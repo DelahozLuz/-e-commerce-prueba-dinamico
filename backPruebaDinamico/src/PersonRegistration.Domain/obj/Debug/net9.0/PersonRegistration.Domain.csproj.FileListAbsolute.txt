@@ -1,0 +1,12 @@
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\bin\Debug\net9.0\PersonRegistration.Domain.deps.json
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\bin\Debug\net9.0\PersonRegistration.Domain.dll
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\bin\Debug\net9.0\PersonRegistration.Domain.pdb
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.AssemblyInfoInputs.cache
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.AssemblyInfo.cs
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.csproj.CoreCompileInputs.cache
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.sourcelink.json
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.dll
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\refint\PersonRegistration.Domain.dll
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\PersonRegistration.Domain.pdb
+C:\Users\delah\OneDrive\Documentos\GitHub\-e-commerce-prueba-dinamico\backPruebaDinamico\src\PersonRegistration.Domain\obj\Debug\net9.0\ref\PersonRegistration.Domain.dll

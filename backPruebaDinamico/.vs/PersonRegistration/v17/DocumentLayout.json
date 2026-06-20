@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30F903D2-658A-486C-BE06-2D21C4C6841C}|src\\PersonRegistration.Domain\\PersonRegistration.Domain.csproj|c:\\users\\delah\\onedrive\\documentos\\github\\-e-commerce-prueba-dinamico\\backpruebadinamico\\src\\personregistration.domain\\entities\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F903D2-658A-486C-BE06-2D21C4C6841C}|src\\PersonRegistration.Domain\\PersonRegistration.Domain.csproj|solutionrelative:src\\personregistration.domain\\entities\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD9FE11-7776-4009-9492-91A2A730E61C}|src\\PersonRegistration.API\\PersonRegistration.API.csproj|c:\\users\\delah\\onedrive\\documentos\\github\\-e-commerce-prueba-dinamico\\backpruebadinamico\\src\\personregistration.api\\dtos\\crearpersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDD9FE11-7776-4009-9492-91A2A730E61C}|src\\PersonRegistration.API\\PersonRegistration.API.csproj|solutionrelative:src\\personregistration.api\\dtos\\crearpersonadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDD9FE11-7776-4009-9492-91A2A730E61C}|src\\PersonRegistration.API\\PersonRegistration.API.csproj|c:\\users\\delah\\onedrive\\documentos\\github\\-e-commerce-prueba-dinamico\\backpruebadinamico\\src\\personregistration.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FDD9FE11-7776-4009-9492-91A2A730E61C}|src\\PersonRegistration.API\\PersonRegistration.API.csproj|solutionrelative:src\\personregistration.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Persona.cs",
+              "DocumentMoniker": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.Domain\\Entities\\Persona.cs",
+              "RelativeDocumentMoniker": "src\\PersonRegistration.Domain\\Entities\\Persona.cs",
+              "ToolTip": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.Domain\\Entities\\Persona.cs",
+              "RelativeToolTip": "src\\PersonRegistration.Domain\\Entities\\Persona.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:35:26.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrearPersonaDto.cs",
+              "DocumentMoniker": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.API\\DTOs\\CrearPersonaDto.cs",
+              "RelativeDocumentMoniker": "src\\PersonRegistration.API\\DTOs\\CrearPersonaDto.cs",
+              "ToolTip": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.API\\DTOs\\CrearPersonaDto.cs",
+              "RelativeToolTip": "src\\PersonRegistration.API\\DTOs\\CrearPersonaDto.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:33:30.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\PersonRegistration.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\delah\\OneDrive\\Documentos\\GitHub\\-e-commerce-prueba-dinamico\\backPruebaDinamico\\src\\PersonRegistration.API\\appsettings.json",
+              "RelativeToolTip": "src\\PersonRegistration.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-20T15:23:48.758Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "PersonRegistration.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Personas": {
+      "post": {
+        "tags": [
+          "Personas"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CrearPersonaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CrearPersonaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CrearPersonaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CrearContactoDto": {
+        "required": [
+          "tipo",
+          "valor"
+        ],
+        "type": "object",
+        "properties": {
+          "tipo": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "valor": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      },
+      "CrearPersonaDto": {
+        "required": [
+          "apellidos",
+          "contactos",
+          "documento",
+          "fechaNacimiento",
+          "nombres"
+        ],
+        "type": "object",
+        "properties": {
+          "documento": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string"
+          },
+          "nombres": {
+            "minLength": 1,
+            "pattern": "^[a-zA-ZáéíóúÁÉÍÓÚüÜñÑ ]+$",
+            "type": "string"
+          },
+          "apellidos": {
+            "minLength": 1,
+            "pattern": "^[a-zA-ZáéíóúÁÉÍÓÚüÜñÑ ]+$",
+            "type": "string"
+          },
+          "fechaNacimiento": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "contactos": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CrearContactoDto"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

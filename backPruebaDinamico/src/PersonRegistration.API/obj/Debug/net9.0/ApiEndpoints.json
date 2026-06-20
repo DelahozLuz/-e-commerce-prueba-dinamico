@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "PersonRegistration.API.Controllers.PersonasController",
+    "Method": "Registrar",
+    "RelativePath": "api/Personas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "PersonRegistration.API.DTOs.CrearPersonaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "8Gv+Joz/xqROgv35aCbIaVvk5JJ+xlFRIJNNd5zDGDA=",
+  "Source": "PersonRegistration.API",
+  "BasePath": "_content/PersonRegistration.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
